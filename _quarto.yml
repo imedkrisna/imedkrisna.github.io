@@ -20,6 +20,8 @@ website:
       - project.qmd
       - href: misc.qmd
         text: misc
+      - href: cv.qmd
+        text: CV
 #      - href: den.qmd
 #        text: DEN papers
         

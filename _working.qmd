@@ -1,0 +1,21 @@
+## Working papers
+
+### Dewan Ekonomi Nasional
+
+- Mansur, A., Azriel, A., Haikal, M., Hugo, G., Aldito, G., Tjahjadi, D., Tan, J., & Gupta, K. (2026). SpiderWeb and Green List: A Reproducible Ownership-Network Framework for Measuring Shareholding Concentration and Verifiable Free Float in Equity Markets. DEN Working Paper No. 7.
+
+- Mansur, A., Gupta, K., & Ginting, T. (2026). The Asymmetric Wealth Effect: Evidence from Stock Market Crashes and Retail Consumption in Indonesia. DEN Working Paper No. 5. <https://github.com/den-econ/wealth-effect>
+
+- Gupta, K., Ginting, T. K., & Afidatie, M. (2026). [Forecasting Indonesian National and Provincial GDP Using Nighttime Light Index](https://dewanekonomi.go.id/publikasi/forecasting-indonesian-national-and-provincial-gdp-using-nighttime-light-index). DEN Working Paper No. 3. <https://github.com/den-econ/nitelite>
+
+- Gupta, K., Yusuf, A. A., Azizi, M. H. G., & Nindraswari, S. A. (2025). [Dampak Tarif Resiprokal Trump terhadap Perekonomian Indonesia: GTAP Model](https://imedkrisna.github.io/trumptariff) (The impact of Trump's reciprocal tariff on the Indonesian economy: a GTAP model).
+
+### Other
+
+- Gupta, K., Anindita, T., & Cili, M. R. (2025). [Komoditas Nikel Indonesia dan Peranannya pada Pasar Global](https://www.researchgate.net/publication/389883484_KOMODITAS_NIKEL_INDONESIA_DAN_PERANANNYA_PADA_PASAR_GLOBAL) (The role of Indonesian nickel in the global market).
+
+- Surianta, A., & Gupta, K. (2024). The Effect of Regional Institutional Quality on Entrepreneurial Flourishing in Decentralized Indonesia. <https://doi.org/10.13140/RG.2.2.30153.66408>
+
+- Gupta, K., & Ratana, D. (2024). [Services and the Third Unbundling](https://imedkrisna.github.io/services/services_document.html). Chapter prepared for ERIA.
+
+- Gupta, K., Narjoko, D., & Ridhwan, M. (2023). The Assessment of Competition, Markup, and Price Determination in the Indonesian Food and Beverage Industry. Bank Indonesia Working Paper WP/03/2023. <https://ideas.repec.org/p/idn/wpaper/wp032023.html>

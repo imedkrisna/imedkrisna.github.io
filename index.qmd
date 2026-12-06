@@ -22,11 +22,14 @@ about:
     text: email
     href: mailto:imed@krisna.or.id
   - icon: file-earmark-person
-    text: CV
-    href: https://www.krisna.or.id/en/#CV
+    text: CV (2 pages)
+    href: https://www.krisna.or.id/files/CV.pdf
+  - icon: file-earmark-text
+    text: Full CV
+    href: cv.qmd
 ---
 
-I am an advisor at Indonesian National Economic Council (Dewan Ekonomi Nasional, DEN). I lecture at Universitas Indonesia and a senior fellow at Center for Indonesian Policy Studies (CIPS).
+I am an economist at the Indonesian National Economic Council (Dewan Ekonomi Nasional, DEN), where I serve as Advisor (Tenaga Ahli Madya). I lecture at Universitas Indonesia and am a senior fellow at the Center for Indonesian Policy Studies (CIPS).
 
 I regularly contribute to [East Asia Forum](https://eastasiaforum.org/author/krisna-gupta/) and [The Conversation Indonesia](https://theconversation.com/profiles/krisna-gupta-1133995)
 
@@ -34,7 +37,7 @@ I spent my free time playing some games and guitars. Do check my twitter and blo
 
 ## Affiliations
 
-- Advisor at Indonesian Economic Council
+- Economist, Advisor (Tenaga Ahli Madya) at Dewan Ekonomi Nasional
 - Lecturer at Universitas Indonesia
 - Senior fellow at Center for Indonesian Policy Studies [(CIPS)](https://www.cips-indonesia.org/about)
 
@@ -54,22 +57,6 @@ I spent my free time playing some games and guitars. Do check my twitter and blo
 
 - Macroeconomic policy and trade.
 
-## Consultancies
+## More
 
-### 2024
-
-- Helping ADBI on estimating cross-price elasticity of cigarette excise.
-
-### 2023
-
-- Advising Prospera on various public policy issues and evaluations with Prospera's revenue team managed by [Rubino Sugana](https://www.linkedin.com/in/rubino-sugana-3aa341/)
-
-### 2022
-
-- CIPS Indonesia and Prospera on the Indonesia's strategic implementation of RCEP with [Achmad Shauki](https://www.linkedin.com/in/achmad-shauki-8991882a/) and [Julia Tijaja](https://www.linkedin.com/in/julia-tijaja-a561074/). 2022.
-
-### 2021
-
-- CIPS Indonesia and Katalis on the impact of IACEPA to Indonesian economy with [Rainer Heufers](https://www.linkedin.com/in/rainerheufers/?originalSubdomain=id) and [David Mitchell](https://www.linkedin.com/in/david-mitchell-05147/).
-
-- PT. LAPI ITB on the economic impact of The Indonesian Sovereign Wealth Funds with [Barli Suryanta, PhD](https://www.linkedin.com/in/barli-suryanta-phd-489ab076/?originalSubdomain=id).
+Publications, working papers, teaching, consulting and talks are in the [full CV](cv.qmd), also available as a [PDF](cv.pdf).

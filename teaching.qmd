@@ -2,24 +2,6 @@
 title: "Teaching"
 ---
 
-## 2023
+Course materials are at [krisna.or.id/courses](https://www.krisna.or.id/courses/).
 
-- Matematika & Statistika (Mathematics & Statistics) at Politeknik APP Jakarta.
-
-- Metodologi Penelitian (Research Methodology) at Politeknik APP Jakarta.
-
-- International Economics at Universitas Indonesia.
-
-- Trade and Industrial Economic Development Analysis at Universitas Indonesia.
-
-## 2022
-
-- Metodologi Penelitian (research Methodology) at Politeknik APP Jakarta.
-
-- Analisis kebijakan perdagangan dan industri (Trade and Industrial Economic Development Analysis) at Universitas Indonesia.
-
-## 2021
-
-- Economics at Universitas Petra.
-
-Powered by Quarto. visit <https://quarto.org/docs/websites> to learn more.
+{{< include _teaching.qmd >}}

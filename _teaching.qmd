@@ -1,0 +1,71 @@
+## Teaching
+
+### Universitas Indonesia
+
+- [International Economics](https://www.krisna.or.id/courses/intecon/), 2023--present.
+
+- [International Finance](https://www.krisna.or.id/courses/intfin/), 2024--present.
+
+- [Kajian Perekonomian Asia Tenggara](https://www.krisna.or.id/courses/kpat/) (Southeast Asian Economies), 2024--present.
+
+- [Trade and Industrial Economic Development Analysis](https://www.krisna.or.id/courses/tradin/) (Analisis Kebijakan Perdagangan dan Industri), 2022--2023.
+
+### Politeknik APP Jakarta
+
+- [Metodologi Penelitian](https://www.krisna.or.id/courses/metopel/) (Research Methodology), 2022--2025.
+
+- Matematika & Statistika (Mathematics & Statistics), 2023--2025.
+
+- [Pengantar Ekonomi](https://www.krisna.or.id/courses/ekon/) (Introduction to Economics), 2023--2025.
+
+- Statistika (Statistics), 2016.
+
+### Universitas Kristen Petra
+
+- Economics, 2021.
+
+### Australian National University (tutor)
+
+- EMET3008 Applied Macro and Financial Econometrics, 2020.
+
+- ECON3101 Microeconomics 3, 2018--2020.
+
+- ECON2102 Macroeconomics 2, 2019.
+
+- POLS3025 Contemporary Political Analysis, 2017.
+
+### Workshops
+
+- [Latihan R](https://imedkrisna.github.io/latihanR) (in Bahasa Indonesia), [Gravity in R](https://imedkrisna.github.io/gravity) and [Gravity in Stata](https://imedkrisna.github.io/statagravity).
+
+## Student supervision
+
+### Current, undergraduate theses, Universitas Indonesia
+
+- Mutiarazahra, Leyla Asri. The Interplay Between Non-Tariff Measures, Minimum Wages, and Informal Employment in the Manufacturing Sector: Evidence from a National Labor Force Survey.
+
+- Idris, Raisa Andranetta. The Trump Tariff Dynamics: Indonesian Case Study.
+
+- Hatta, Reyhan. Fiscal dominance in a small open economy.
+
+### Undergraduate theses, Universitas Indonesia, 2026
+
+- Widyadi, Bernadette Gabriela. The Pollution Haven Effect of the ASEAN-China Free Trade Agreement (ACFTA): Evidence from Indonesia's Manufacturing Sector Emissions.
+
+- Fauzi, Aiko Putri. Institutional Quality and the Distributional Effects of Capital Account Liberalization in Asia.
+
+- Caksono, Grace Reinhardinanti Dee. Do Industries Learn from Upstream? The Role of Vertical Spillovers in Shaping Energy Intensity across ASEAN-5 Countries.
+
+- Sitompul, Bianca Emmanuela Dominique. Does Closing the Digital Divide Improve Innovation? Evidence from Developed and Developing Countries.
+
+### Master's theses, 2023
+
+- Gani, Muhammad R. Analisis Pengaruh Pajak Ekspor Terhadap Kinerja Ekspor Turunan Minyak Kelapa Sawit di Indonesia.
+
+- Andiani, Desy. Analisis Pengaruh Rules of Origin (ROO) terhadap Kinerja Ekspor Indonesia: Studi Kasus Perdagangan Indonesia-Jepang.
+
+- Syahputri, Evanti A. Analisis Pengaruh Perjanjian Bilateral Indonesia-Japan Economic Partnership Agreement (IJEPA) pada Perdagangan Sektor Jasa di Indonesia.
+
+- Pertiwi, Gita P. Pengaruh Technical Barriers to Trade (TBT) dan Sanitary and Phytosanitary (SPS) oleh Negara RCEP terhadap Ekspor Indonesia.
+
+- Pane, Rio B. M. Foreign Direct Investment (FDI) dan Ekspor Spillover pada Industri Manufaktur di Indonesia.

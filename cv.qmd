@@ -1,0 +1,49 @@
+---
+title: "Krisna Gupta"
+subtitle: "Curriculum Vitae"
+date: last-modified
+date-format: "MMMM YYYY"
+format:
+  html:
+    toc: true
+  typst:
+    output-file: cv.pdf
+    toc: false
+    papersize: a4
+    margin:
+      x: 2.2cm
+      y: 2.2cm
+    fontsize: 10pt
+    number-sections: false
+---
+
+Economist, Dewan Ekonomi Nasional (National Economic Council, Republic of Indonesia)
+
+<imed@krisna.or.id> | [imedkrisna.github.io](https://imedkrisna.github.io/) | [krisna.or.id](https://www.krisna.or.id/) | ORCID [0000-0001-8695-0514](https://orcid.org/0000-0001-8695-0514) | [Google Scholar](https://scholar.google.com/citations?user=FtBxfAcAAAAJ&hl=en) | [GitHub](https://github.com/imedkrisna)
+
+This is the full version. A two-page version is available at [krisna.or.id/files/CV.pdf](https://www.krisna.or.id/files/CV.pdf).
+
+## Research interests
+
+Trade and industrial policy (tariffs, non-tariff measures, trade agreements, local content requirements, export bans); manufacturing growth and productivity; Indonesian macroeconomics and fiscal policy; CGE and macroeconomic modelling.
+
+{{< include _employment.qmd >}}
+
+{{< include _working.qmd >}}
+
+{{< include _research.qmd >}}
+
+{{< include _grants.qmd >}}
+
+{{< include _consulting.qmd >}}
+
+{{< include _teaching.qmd >}}
+
+{{< include _talks.qmd >}}
+
+## Skills
+
+- Econometrics and data: Stata, R, Python.
+- Structural modelling: GEMPACK/TABLO (GTAP family of CGE models).
+- Documents: Quarto, LaTeX.
+- Languages: Indonesian (native), English (fluent).
